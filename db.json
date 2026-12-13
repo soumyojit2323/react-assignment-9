@@ -1,0 +1,45 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "The Quiet Art of Paying Attention",
+      "author": "Mara Ellison",
+      "category": "Lifestyle",
+      "date": "2025-03-18",
+      "content": "We have become very good at looking without seeing. On the train, our eyes move across the city while our attention stays somewhere in a glowing rectangle. At dinner, we listen for our turn to speak instead of listening for what is actually being said. The world keeps offering itself to us, patiently, in a thousand small details.\n\nLast spring, I started taking the long way home. Nothing dramatic changed. I noticed a corner shop arranging oranges into a perfect pyramid, a child teaching a patient dog to sit, and how the light on the brick buildings turns honey-colored just before dusk. These are ordinary things. That is precisely the point.\n\nAttention is not a productivity trick or a resource to be optimized. It is a form of generosity. When we give a moment our full presence, even a familiar street becomes a place we have never quite been before. The practice is simple: put the phone away, let a conversation breathe, and look long enough for the details to arrive.\n\nThe days do not get longer when we pay attention. They do, however, become more fully ours.",
+      "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1400&q=85",
+      "videoUrl": ""
+    },
+    {
+      "id": "2",
+      "title": "A Field Guide to Starting Before You're Ready",
+      "author": "Theo Park",
+      "category": "Culture",
+      "date": "2025-03-12",
+      "content": "There is a particular kind of courage that rarely gets celebrated: beginning while the plan is still a little blurry. We tend to imagine that the people who make things have a secret map, a quiet confidence, and a desk that is always clear. More often, they have a draft full of questions and the willingness to make one small decision at a time.\n\nMy first ceramics class was supposed to be a short experiment. I had never touched clay, and I was fairly certain I would be bad at it. For weeks, everything I made leaned dramatically to one side. Then one afternoon, I stopped trying to produce a perfect bowl and began paying attention to the feel of the wheel beneath my hands. That was when it started to become fun.\n\nReadiness is often something we feel after we begin, not before. The first step gives us information that thinking alone cannot provide. It shows us which questions matter and which worries were only shadows on the wall.\n\nSo start with what you have. Make the awkward version. Ask the beginner question. Let the first attempt be a conversation with the work, rather than a verdict on your ability.",
+      "imageUrl": "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=1400&q=85",
+      "videoUrl": ""
+    },
+    {
+      "id": "3",
+      "title": "The Future of the Web Should Feel Human",
+      "author": "Jules Bennett",
+      "category": "Technology",
+      "date": "2025-03-06",
+      "content": "The internet was once imagined as a place where anyone could publish an idea and find the people who needed it. Somewhere along the way, much of our online experience became optimized for keeping us there. The distinction matters. One kind of technology helps us do what we came to do; the other quietly changes what we came for.\n\nA more human web is not necessarily a slower web, or one without algorithms. It is a web that makes its priorities legible. It gives people control over their attention, makes room for small communities, and does not confuse engagement with care. These are design choices, not technical impossibilities.\n\nI have been encouraged by the little corners of the internet that still feel personal: the neighborhood newsletter with its imperfect typography, the forum where someone answers the same question kindly for the fiftieth time, the blog that ends with a reading list rather than a demand to subscribe.\n\nWe can build tools that respect the people using them. We can choose defaults that serve the reader, and success metrics that measure whether someone found what they needed. The future of the web is not settled. It is being made, one thoughtful choice at a time.",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=85",
+      "videoUrl": "https://www.youtube.com/watch?v=jfKfPfyJRdk"
+    },
+    {
+      "id": "4",
+      "title": "Notes from a City That Wakes Slowly",
+      "author": "Amira Sol",
+      "category": "Travel",
+      "date": "2025-02-26",
+      "content": "Before the cafes unlock their doors, Lisbon belongs to the people who sweep its sidewalks. The delivery vans come next, then the first tram, bright yellow against the blue-white morning. By the time the city is fully awake, I have already walked three neighborhoods and had one very serious conversation with a baker about the best custard tart in town.\n\nTravel advice often arrives as a list of places to check off. But my favorite memories have never been the famous view at the end of a queue. They are the slow hours between plans: a bench in the shade, a street musician warming up, a kind stranger drawing a map on the back of a receipt.\n\nI left my itinerary open this trip. Instead of making the city fit inside a schedule, I let the day suggest what came next. It meant taking a wrong turn and finding a garden tucked behind a church. It meant eating lunch when I was hungry, not when a reservation told me to. It meant learning the shape of one small place instead of collecting the names of many.\n\nThere is a pleasure in arriving somewhere and giving it enough time to surprise you. The best souvenir might be a new pace.",
+      "imageUrl": "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=1400&q=85",
+      "videoUrl": ""
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
